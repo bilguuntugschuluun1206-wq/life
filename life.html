@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Амьдралын Зам</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <div class="hud">
+      <span id="ageLabel">Нас: 4</span>
+      <span id="stageLabel">Хүүхэд нас</span>
+      <span id="deliveredLabel">Хүргэлт: 0</span>
+      <span id="timeLabel">Өглөө → Үд</span>
+      <span id="boundaryLabel">Нээгдсэн хязгаар: 800м</span>
+      <button id="muteBtn" type="button">Дуу: ON</button>
+      <span id="zoneLabel">Хуучин хороолол</span>
+      <span id="positionLabel">Байршил: 0м</span>
+      <span id="inventoryLabel">🐱 3 | 🐶 3</span>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="game" width="480" height="270" aria-label="Амьдралын Зам тоглоом"></canvas>
+    </div>
+    <div class="controls" aria-label="Тоглоомын удирдлага">
+      <button id="leftBtn" type="button" aria-label="Зүүн тийш явах">◀</button>
+      <button id="rightBtn" type="button" aria-label="Баруун тийш явах">▶</button>
+      <button id="feedBtn" type="button" aria-label="Ойрын амьтанд хоол өгөх">F Хоол</button>
+      <button id="carryBtn" type="button" aria-label="Амьтныг өргөх эсвэл тавих">E Өргөх</button>
+      <button id="yesuiBtn" type="button" aria-label="Есүйд тусламж авах">G Есүй</button>
+    </div>
+    <p id="statusLabel" class="hint">A/D эсвэл сум товчоор явна. F хоол, E өргөх/тавих.</p>
+    <p id="toast" class="toast"></p>
+  </main>
+  <div id="startOverlay" class="start-overlay">
+    <div class="start-card">
+      <h1>Амьдралын Зам</h1>
+      <p>Хар үстэй охин 4 наснаас 40 нас хүртэл муур, нохойг дулаан газар хүргэнэ.</p>
+      <p>A/D эсвэл сум: явах · F: хооллох · E: өргөх/тавих · G: Есүй · M: дуу</p>
+      <button id="startBtn" type="button">Эхлэх (Enter / Space)</button>
+    </div>
+  </div>
+  <div id="finaleOverlay" class="finale-overlay">
+    <div class="finale-card">
+      <h2>Амьдралын Зам — Тайлан</h2>
+      <div id="reportText"></div>
+      <button id="replayBtn" type="button">Дахин тоглох</button>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
